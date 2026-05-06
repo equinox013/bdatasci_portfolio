@@ -1,0 +1,105 @@
+# ============================================================
+# bdatasci_portfolio — .gitignore
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.env
+.venv
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Data Science artefacts ---
+*.safetensors
+*.ckpt
+
+# --- Large files (excluded — see unit READMEs for data sources) ---
+sit307/w4/data.csv
+sit307/w2/microclimate-sensors-data.csv
+sit319/a4_new/arXiv_scientific dataset_mod.csv
+sit319/a2_new/MIT-BIH Arrhythmia Database.csv
+sit220/1.6D/data/flights.csv
+
+# --- HuggingFace model checkpoint directories ---
+sit319/a4/distilgpt2_baseline/
+sit319/a4/distilgpt2_finetuned_undrip/
+sit319/a4/distilgpt2_lora_adapted/
+sit319/a4_new/distilgpt2_baseline/
+sit319/a4_new/runs_finetune/
+sit319/a4_new/runs_lora/
+
+# --- KTH video dataset (public benchmark — not portfolio IP) ---
+sit343/activeclass7/kth_data/
+
+# --- .NET / C# build output ---
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.DotSettings
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ============================================================
+# sit232 — Lab exercises excluded from portfolio
+# Reason: introductory syntax drills, debugging exercises,
+# and iterative drafts superseded by final submissions.
+# Portfolio-worthy assessments (Car, Banking, Polynomial,
+# ReactionGame, Birds, LambdaGenerics, BankingSystem-v4)
+# are NOT excluded and will push normally.
+# ============================================================
+sit232/Animals-6.2P/
+sit232/ArrayList-3.1P/
+sit232/BuggySoft-4.2C/
+sit232/BuggySoft-4.2C-Ans/
+sit232/DivisbleFour-1.2P/
+sit232/DoCasting-1.1P/
+sit232/Employee-2.1P/
+sit232/ExceptionHandling-4.1P/
+sit232/GuessingNumber-1.2P/
+sit232/IfStatement-1.1P/
+sit232/Microwave-1.1P/
+sit232/MobileProgram-2.1P/
+sit232/MyDate-2.3C/
+sit232/Overloading-5.1P/
+sit232/Polynomial-v1/
+sit232/Q6-Ans-5.1P/
+sit232/Repetition-1.2P/
+sit232/SimpleReactionMachine Console/
+sit232/SimpleReactionMachine Tester/
+sit232/SwitchStatement-1.1P/
+sit232/whack-an-error-1.1p/
+sit232/whack-an-error-1.2p/
+sit232/Zoo-5.1P/
+sit232/Zoo-Inheritance-5.1P/
+sit232/BankingSystem/
+sit232/BankingSystem-v1/
+sit232/BankingSystem-v2/
+sit232/BankingSystem-v3/
+
+sit319/a3_new/img/
+sit319/a3/img/
+sit307/w8-d/random_forest_pipeline.joblib
+sit319/a3/waste_classifier_model.h5
+sit319/a3/waste_classifier_model_2.h5
+sit319/a3/waste_classifier_model_3.h5
